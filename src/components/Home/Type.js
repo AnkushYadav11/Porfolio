@@ -7,7 +7,8 @@ function Type() {
       options={{
         strings: [
           "Software Developer",
-          "Freelancer",
+          "PHP Developer",
+          "Web Developer",
           "MERN Stack Developer",
           "Open Source Contributor",
         ],

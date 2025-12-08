@@ -8,15 +8,14 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi everyone! I’m <span className="purple">Soumyajit Behera</span>{" "}
-            from <span className="purple">Bhubaneswar, India</span>.
+            Hi everyone! I’m <span className="purple">Ankush Yadav</span>{" "}
+            from <span className="purple">Mumbai, India</span>.
             <br />
-            I’m currently working as a{" "}
-            <span className="purple">Software Developer</span> at{" "}
-            <span className="purple">Juspay</span>.
-            <br />I hold an Integrated M.Sc. (IMSc) in{" "}
-            <span className="purple">Mathematics and Computing</span> from{" "}
-            <span className="purple">BIT Mesra</span>.
+            I am an aspiring software developer with a{" "}
+            <span className="purple"> Bachelor of Engineering in Electronics and Telecommunication,</span> passionate about building modern and efficient web applications.{" "}
+            <br /> I have hands-on experience working with technologies like{" "}
+            <span className="purple">JavaScript, React, Node.js, PHP, MySQL,</span> and{" "}
+            <span className="purple">MongoDB</span>.
             <br />
             <br />
             Outside of coding, I love engaging in activities that keep me
@@ -38,7 +37,7 @@ function AboutCard() {
           <p style={{ color: "rgb(155 126 172)" }}>
             "Strive to build things that make a difference!"{" "}
           </p>
-          <footer className="blockquote-footer">Soumyajit</footer>
+          <footer className="blockquote-footer">Ankush Yadav</footer>
         </blockquote>
       </Card.Body>
     </Card>
